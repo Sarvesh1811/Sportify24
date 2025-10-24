@@ -1,0 +1,53 @@
+<section>
+        
+      </section>
+
+      <section className="max w-7xl mx-auto px-6 py-12 h-full w-full ">
+        <div className="bg-white border rounded-xl shadow-sm overflow-hidden">
+          <div className="grid grid-cols-12 gap-6 items-center p-6">
+            <div className="col-span-12 md:col-span-5">
+              <img
+                src="./ball.png"
+                alt="Player jumping"
+                width={800}
+                height={800}
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <div className="col-span-12 md:col-span-2">
+              {stats.map((s, i) => (
+                <div key={i} className="text-center border border-gray-300 rounded-lg p-4 text-center shadow-sm rounded-lg p-4 flex items-center justify-center gap-4  bg-blue-300 flex-6">
+                  <h1 className="text-2xl font-extrabold text-white bg-blue-600 rounded-2xl">
+                    {s.value}
+                  </h1>
+                  <p className="text-gray-700 text-sm mt-1">{s.label}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="col-span-12 md:col-span-5 text-gray-500 pb-60 w-1/2 text-left p-6 flex flex-col justify-between h-full">
+                <h2 className="text-sm font-semibold text-blue-600  mb-1">About Us</h2>
+             <p className="text-gray-800 text-left mb-6"> Welcome to <span className="text-black">"Sportify24"</span>-your
+              24/7 hub for health, fitness, fun! With top-notch facilities and
+              expert trainers, we offer the perfect space for indoor and outdoor
+              sports at every level
+              </p>
+
+              <div className=""><span className="font-bold text-black">Why Choose</span> <span className="text-blue-600">Sportify24 ?</span>
+              <ul>
+                <li> 24/7 Access: Play anytime, day or night.</li>
+                <li> Top-Notch Facitlites: Modern courts, fields, and fitness equipment.</li>
+                <li> Diverse Sports Options: Over 15 indoor and outdoor games.</li>
+                <li> Professional Training: Expert-led coaching programs for all ages.</li>
+              </ul>
+              
+              
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+};
